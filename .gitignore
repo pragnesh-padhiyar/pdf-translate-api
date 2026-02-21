@@ -1,0 +1,36 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# ---- Storage (generated at runtime) ----
+storage/
+models/
+
+# ---- Environment ----
+.env
+!.env.example
+
+# ---- Fonts (downloaded at runtime) ----
+fonts/*.ttf
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
